@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "minor_version": 12,
+  "key": "core.device_registry",
+  "data": {
+    "devices": [
+      {"area_id":null,"config_entries":["01KTR3KM18X3PHVM4J1HNRG2XG"],"config_entries_subentries":{"01KTR3KM18X3PHVM4J1HNRG2XG":[null]},"configuration_url":null,"connections":[],"created_at":"2026-06-10T06:30:39.401407+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"a074d97837db0ff9d7ffaf830a65e4e0","identifiers":[["sun","01KTR3KM18X3PHVM4J1HNRG2XG"]],"labels":[],"manufacturer":null,"model":null,"model_id":null,"modified_at":"2026-06-10T06:30:39.401435+00:00","name_by_user":null,"name":"Sun","primary_config_entry":"01KTR3KM18X3PHVM4J1HNRG2XG","serial_number":null,"sw_version":null,"via_device_id":null},
+      {"area_id":null,"config_entries":["01KTR3KM7218VC29P7SHDXN3QQ"],"config_entries_subentries":{"01KTR3KM7218VC29P7SHDXN3QQ":[null]},"configuration_url":"homeassistant://config/backup","connections":[],"created_at":"2026-06-10T06:30:39.602098+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"ccdc6ef463b13e220dd8b57fffcc7626","identifiers":[["backup","backup_manager"]],"labels":[],"manufacturer":"Home Assistant","model":"Home Assistant Backup","model_id":null,"modified_at":"2026-06-10T06:30:39.602126+00:00","name_by_user":null,"name":"Backup","primary_config_entry":"01KTR3KM7218VC29P7SHDXN3QQ","serial_number":null,"sw_version":"2026.6.2","via_device_id":null}
+    ],
+    "deleted_devices": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "auth",
+  "data": {
+    "users": [
+      {
+        "id": "22b156916dfa41189c7412c11e2a0e39",
+        "group_ids": [
+          "system-read-only"
+        ],
+        "is_owner": false,
+        "is_active": true,
+        "name": "Home Assistant Content",
+        "system_generated": true,
+        "local_only": false
+      }
+    ],
+    "groups": [
+      {
+        "id": "system-admin",
+        "name": "Administrators"
+      },
+      {
+        "id": "system-users",
+        "name": "Users"
+      },
+      {
+        "id": "system-read-only",
+        "name": "Read Only"
+      }
+    ],
+    "credentials": [],
+    "refresh_tokens": [
+      {
+        "id": "0eb401f6013e4c5fb43c5786d13a22c9",
+        "user_id": "22b156916dfa41189c7412c11e2a0e39",
+        "client_id": null,
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "system",
+        "created_at": "2026-06-10T06:30:36.942289+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "a5705bd005745e331765be7c25515008b1962fe3cda39879a48d2d5e50b52241a856e194dd954dcd2e68ba13f7e798a164b2e785da2165ce1a54910d4160c29a",
+        "jwt_key": "51c1c0e5f9af6ae9316f4c0272c5f6367c188a0e208408f40b4b5e8e43e3429fb261033c849347413dfbe6fc2914136ac4a8250a1a4a384d4c83e3d95aed2cf0",
+        "last_used_at": null,
+        "last_used_ip": null,
+        "expire_at": null,
+        "credential_id": null,
+        "version": "2026.6.2"
+      }
+    ]
+  }
+}
